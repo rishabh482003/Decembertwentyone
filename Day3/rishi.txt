@@ -1,0 +1,26 @@
+Lecture 3 / 20/12/25
+
+Cascading Effect
+
+1) Inline Css was get high priority ; when write css
+2) Then id 3) then class 4) then Tag's (H1,H2) 
+
+Inline ko bhi overlap karna hai toh important likh do :-  
+h1{
+    background-color: aqua !important;
+ }
+----------------------------------------------------------------------
+
+Css Positioning :-  first.html/styler.css
+
+Five types of Positioning
+1) Static ; this is by default
+2) Relative ; To make the content Relative to move anywhere
+3) Fixed ; To make the content fixed
+4) Sticky ; To make the content Sticky at anywhere 
+5) Absolute ; 
+
+H.W - Sweden Flag / Japan Flag
+
+
+
